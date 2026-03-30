@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface-dim: #d9dadb;
+  --color-on-secondary-fixed-variant: #344573;
+  --color-surface-container-highest: #e1e3e4;
+  --color-secondary-fixed: #dae2ff;
+  --color-secondary: #4c5d8d;
+  --color-primary-fixed-dim: #b2c5ff;
+  --color-tertiary-container: #b4151d;
+  --color-on-background: #191c1d;
+  --color-secondary-container: #b6c8fe;
+  --color-on-tertiary-container: #ffc5bf;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-container-lowest: #ffffff;
+  --color-secondary-fixed-dim: #b4c5fb;
+  --color-primary-container: #0052cc;
+  --color-inverse-primary: #b2c5ff;
+  --color-surface-container-low: #f3f4f5;
+  --color-tertiary-fixed: #ffdad6;
+  --color-outline-variant: #c3c6d6;
+  --color-surface-variant: #e1e3e4;
+  --color-inverse-on-surface: #f0f1f2;
+  --color-primary: #003d9b;
+  --color-on-tertiary-fixed-variant: #930010;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed-dim: #ffb3ac;
+  --color-background: #f8f9fa;
+  --color-on-primary: #ffffff;
+  --color-on-surface-variant: #434654;
+  --color-outline: #737685;
+  --color-surface-container: #edeeef;
+  --color-on-surface: #191c1d;
+  --color-on-secondary-fixed: #021945;
+  --color-on-secondary-container: #415382;
+  --color-surface-container-high: #e7e8e9;
+  --color-error-container: #ffdad6;
+  --color-on-primary-fixed: #001848;
+  --color-on-secondary: #ffffff;
+  --color-on-primary-container: #c4d2ff;
+  --color-surface: #f8f9fa;
+  --color-tertiary: #8c000e;
+  --color-on-error-container: #93000a;
+  --color-on-tertiary-fixed: #410003;
+  --color-inverse-surface: #2e3132;
+  --color-surface-tint: #0c56d0;
+  --color-error: #ba1a1a;
+  --color-on-primary-fixed-variant: #0040a2;
+  --color-primary-fixed: #dae2ff;
+  --color-on-error: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.architect-gradient {
+  background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+}
+
+.glass-nav {
+  @apply bg-white/80 dark:bg-slate-950/80 backdrop-blur-md;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
